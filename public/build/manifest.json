@@ -1,0 +1,16 @@
+{
+  "resources/scripts/app.js": {
+    "file": "assets/app-Bj43h_rG.js",
+    "name": "app",
+    "src": "resources/scripts/app.js",
+    "isEntry": true
+  },
+  "resources/styles/global.css": {
+    "file": "assets/global-CJUPoZpf.css",
+    "src": "resources/styles/global.css",
+    "isEntry": true,
+    "names": [
+      "global.css"
+    ]
+  }
+}

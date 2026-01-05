@@ -1,0 +1,16 @@
+@utility default-spacing {
+    @apply py-4 px-5%;
+}
+
+@utility variant-small-caps {
+    font-variant: small-caps;
+}
+
+@utility hide-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
